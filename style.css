@@ -1,0 +1,57 @@
+body {
+    background-color: rgb(222, 89, 40);
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+.mainhead {
+    height: 600px;
+    background-color: aliceblue;
+    width: 600px;
+    border: 10px solid rgb(0, 195, 255);
+    border-radius: 20px;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+.maincontainer {
+    display: flex;
+    justify-content: center;
+    
+}
+
+.container {
+    height: 50px;
+    width: 400px;
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+    background-color: rgb(192, 189, 189);
+    border-radius: 20px;
+
+}
+
+.header {
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.btn {
+    width: 100px;
+    font-size: 20px;
+    background-color: rgb(255, 251, 205);
+    border: 2px solid yellowgreen;
+    border-radius: 20px;
+}
+.footer{
+    font-size: 30px;
+    cursor: pointer;
+    padding: 40px 20px 20px 80px;
+   
+
+}
